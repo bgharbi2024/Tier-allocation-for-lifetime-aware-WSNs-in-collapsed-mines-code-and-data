@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+# folders created automatically when the modules are imported or the main campaigns run
+results_v4_0/
+results_v4_7/
+results_v4_7_*/
